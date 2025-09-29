@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-bottom: 16px;
+}
+
+#app {
+  padding: 20px;
+}
+
+nav {
+  height: 50px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+nav a {
+  text-decoration: none;
+  color: gray;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: bolder;
+  text-transform: lowercase;
+  font-size: 25px;
+  margin-top: 50px;
+}
+nav a nav a:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+.about .about-header {
+  background-image: url(../images/blue-header.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 660px;
+}
+.about .about-body {
+  background-image: url(../images/blue-body.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 800px;
+}
+.about .about-body .about-info-cont {
+  width: 500px;
+  height: 800px;
+  margin-left: 200px;
+  margin-top: 100px;
+}
+.about .about-body .about-info-cont .about-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-top: 200px;
+  font-size: 25px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: #346ec5;
+}
+.about .about-body .about-info-cont .about-paragraph {
+  color: gray;
+  font-size: 17px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  padding-top: 15px;
+}
+
+.home .home-header {
+  background-image: url(../images/pink-header.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 660px;
+}
+.home .home-body {
+  background-image: url(../images/pink-body.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 800px;
+}
+.home .home-body .info-cont {
+  width: 500px;
+  height: 800px;
+  margin-left: 200px;
+  margin-top: 100px;
+}
+.home .home-body .info-cont .title {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-top: 200px;
+  font-size: 21px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: #dc6363;
+}
+.home .home-body .info-cont .paragraph {
+  color: gray;
+  font-size: 17px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.contact .contact-header {
+  background-image: url(../images/green-header.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 660px;
+}
+.contact .contact-body {
+  background-image: url(../images/green-body.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 800px;
+}
+.contact .contact-body .contact-info-cont {
+  width: 500px;
+  height: 800px;
+  margin-left: 200px;
+  margin-top: 100px;
+}
+.contact .contact-body .contact-info-cont .contact-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-top: 200px;
+  font-size: 25px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: #57be9f;
+}
+.contact .contact-body .contact-info-cont .contact-paragraph {
+  color: gray;
+  font-size: 17px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  padding-top: 15px;
+}
+
+.footer {
+  margin: 0 auto;
+}
+.footer .logo {
+  width: 200px;
+  height: 100%;
+  background-image: url(../images/owala-logo.png);
+}
+
+.products .products-header {
+  background-image: url(../images/yellow-header.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 660px;
+}
+.products .products-body {
+  background-image: url(../images/yellow-body.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 800px;
+}
+.products .products-body .products-info-cont {
+  width: 500px;
+  height: 800px;
+  margin-left: 200px;
+  margin-top: 100px;
+}
+.products .products-body .products-info-cont .products-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-top: 200px;
+  font-size: 25px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: #f19a5c;
+}
+.products .products-body .products-info-cont .products-paragraph {
+  color: gray;
+  font-size: 17px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  padding-top: 15px;
+}
+
+.blog .blog-header {
+  background-image: url(../images/purple-header.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 660px;
+}
+.blog .blog-body {
+  background-image: url(../images/purple-body.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 800px;
+}
+.blog .blog-body .blog-info-cont {
+  width: 500px;
+  height: 800px;
+  margin-left: 200px;
+  margin-top: 100px;
+}
+.blog .blog-body .blog-info-cont .blog-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-top: 200px;
+  font-size: 25px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: #4b2472;
+}
+.blog .blog-body .blog-info-cont .blog-paragraph {
+  color: gray;
+  font-size: 17px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  padding-top: 15px;
+}
